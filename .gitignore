@@ -1,0 +1,15 @@
+node_modules/
+data/
+data-*/
+client/dist/
+*.log
+graphify-out/
+
+.studio-uploads/
+*.err
+.env
+.env.*
+.dev.vars
+*.db
+*.db-*
+.claude/
